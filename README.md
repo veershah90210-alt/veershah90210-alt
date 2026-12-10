@@ -10,7 +10,7 @@ Computer Science & Engineering @ SVNIT Surat
 
 <p>
   <a href="https://github.com/veershah90210-alt">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/veer-shah-7aa2b9372/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -32,6 +32,8 @@ I enjoy building end-to-end applications, understanding how systems work under t
 - 🤖 **AI Engineering:** RAG pipelines, hybrid retrieval and vector search
 - 🧠 **Problem Solving:** 350+ LeetCode problems and competitive programming
 - 🏆 **Hackathons:** Two consecutive hackathon podium finishes
+- 🏅 **Open Source:** 2nd Place — Git 'Em All, CEV NIT Surat
+- 🎤 **Leadership:** ISEA Campus Ambassador at SVNIT
 - 🚀 **Currently interested in:** Scalable software systems, AI engineering and backend development
 
 ---
@@ -185,14 +187,17 @@ I actively practice Data Structures and Algorithms to improve my algorithmic thi
 
 | Achievement | Result |
 |---|---|
+| Git 'Em All — CEV NIT Surat | 🥈 2nd Place |
 | Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB | 🥈 2nd Place |
 | M# 2026 — MIT Manipal | 🥉 3rd Place |
 | ACM Summer Challenge 2026 | 1st in Qualifiers, 4th in Finals |
 | JEE Main | 99.52 Percentile |
 | JEE Advanced | AIR 7877 |
 
-**Hackathon Highlights**
+**Highlights**
 
+- Secured 2nd Place in Git 'Em All, an open-source contribution competition by CEV NIT Surat.
+- Serving as an ISEA Campus Ambassador at SVNIT.
 - Led a three-member team to 2nd Place at Uncharted Hackathon 2026.
 - Secured 3rd Place at M# 2026, MIT Manipal.
 - Achieved podium finishes in consecutive hackathons.
