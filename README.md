@@ -1,4 +1,4 @@
-
+ 
 <div align="center">
 
 # VEER SHAH
@@ -223,6 +223,10 @@ August 2025 – Present
 <br/>
 
 <img width="65%" src="https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=veershah90210-alt&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
