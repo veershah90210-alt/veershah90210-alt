@@ -9,12 +9,12 @@
 *Building intelligent applications, engineering practical solutions, and solving challenging problems.*
 
 \<p>
-\<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
-\<a href="[https://www.linkedin.com/in/veer-shah-7aa2b9372/](https://www.linkedin.com/in/veer-shah-7aa2b9372/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
-\<img src="[https://img.shields.io/badge/SVNIT-Surat-2563EB?style=for-the-badge](https://img.shields.io/badge/SVNIT-Surat-2563EB?style=for-the-badge)"/>
+&#x20; \<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/veer-shah-7aa2b9372/](https://www.linkedin.com/in/veer-shah-7aa2b9372/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+&#x20; \<img src="[https://img.shields.io/badge/SVNIT-Surat-2563EB?style=for-the-badge](https://img.shields.io/badge/SVNIT-Surat-2563EB?style=for-the-badge)" />
 \</p>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=2563EB](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=2563EB)" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=2563EB](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=2563EB)" width="100%" />
 
 \</div>
 
@@ -78,13 +78,13 @@ Codeforces Pupil — 1363
 ### Programming Languages
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript](https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript)"/>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript](https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript)" />
 \</p>
 
 ### Frontend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=react,vite,html,css,tailwind](https://skillicons.dev/icons?i=react,vite,html,css,tailwind)"/>
+\<img src="[https://skillicons.dev/icons?i=react,vite,html,css,tailwind](https://skillicons.dev/icons?i=react,vite,html,css,tailwind)" />
 \</p>
 
 - React 19
@@ -98,7 +98,7 @@ Codeforces Pupil — 1363
 ### Backend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,flask](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask)"/>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,flask](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask)" />
 \</p>
 
 - Node.js and Express.js
@@ -110,7 +110,7 @@ Codeforces Pupil — 1363
 ### Databases
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite)"/>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite)" />
 \</p>
 
 - MongoDB Atlas
@@ -138,7 +138,7 @@ Codeforces Pupil — 1363
 ### Tools & Platforms
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,vercel](https://skillicons.dev/icons?i=git,github,linux,vscode,vercel)"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,vercel](https://skillicons.dev/icons?i=git,github,linux,vscode,vercel)" />
 \</p>
 
 - Git & GitHub
@@ -167,10 +167,10 @@ Codeforces Pupil — 1363
 **RAG-Powered Pokémon Intelligence Platform**
 
 \<p>
-\<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)"/>
-\<img src="[https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Gemini-AI-4285F4?logo=google](https://img.shields.io/badge/Gemini-AI-4285F4?logo=google)"/>
+\<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)" />
+\<img src="[https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Gemini-AI-4285F4?logo=google](https://img.shields.io/badge/Gemini-AI-4285F4?logo=google)" />
 \</p>
 
 \
@@ -199,12 +199,7 @@ Led a three-member team, **404NotFound**, to secure 2nd Place at Uncharted Hacka
 
 **Working Capital Resilience Platform**
 
-\<p>
-\<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/FastAPI-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-009688?logo=fastapi)"/>
-\<img src="[https://img.shields.io/badge/SQLAlchemy-Backend-D71F00](https://img.shields.io/badge/SQLAlchemy-Backend-D71F00)"/>
-\</p>
+\<p> \<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/FastAPI-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-009688?logo=fastapi)" /> \<img src="[https://img.shields.io/badge/SQLAlchemy-Backend-D71F00](https://img.shields.io/badge/SQLAlchemy-Backend-D71F00)" /> \</p>
 
 \
 
@@ -225,9 +220,7 @@ A platform designed to help SMEs anticipate supply-chain disruptions and protect
 
 **Achievement: 🥉 3rd Place — M# 2026, MIT Manipal**
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
@@ -237,12 +230,9 @@ I actively practice Data Structures and Algorithms to improve my algorithmic thi
 
 \<div align="center">
 
-\<a href="[https://leetcode.com/](https://leetcode.com/)">
-\<img src="[https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-\</a>
-\<a href="[https://codeforces.com/](https://codeforces.com/)">
-\<img src="[https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge\&logo=codeforces\&logoColor=white)"/>
-\</a>
+\<a href="[https://leetcode.com/](https://leetcode.com/)"> \<img src="[https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a>
+
+\<a href="[https://codeforces.com/](https://codeforces.com/)"> \<img src="[https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge\&logo=codeforces\&logoColor=white)" /> \</a>
 
 \</div>
 
@@ -259,32 +249,13 @@ I actively practice Data Structures and Algorithms to improve my algorithmic thi
 
 \<div align="center">
 
-\<table>
-\<tr>
-\<th>Achievement\</th>
-\<th>Result\</th>
-\</tr>
-\<tr>
-\<td>Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB\</td>
-\<td>🥈 \<b>2nd Place\</b>\</td>
-\</tr>
-\<tr>
-\<td>M# 2026 — MIT Manipal\</td>
-\<td>🥉 \<b>3rd Place\</b>\</td>
-\</tr>
-\<tr>
-\<td>ACM Summer Challenge 2026\</td>
-\<td>\<b>1st Qualifiers, 4th Finals\</b>\</td>
-\</tr>
-\<tr>
-\<td>JEE Main\</td>
-\<td>\<b>99.52 Percentile\</b>\</td>
-\</tr>
-\<tr>
-\<td>JEE Advanced\</td>
-\<td>\<b>AIR 7877\</b>\</td>
-\</tr>
-\</table>
+| Achievement                                      |             Result             |
+| :----------------------------------------------- | :----------------------------: |
+| Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB |        🥈 **2nd Place**        |
+| M# 2026 — MIT Manipal                            |        🥉 **3rd Place**        |
+| ACM Summer Challenge 2026                        | **1st Qualifiers, 4th Finals** |
+| JEE Main                                         |      **99.52 Percentile**      |
+| JEE Advanced                                     |          **AIR 7877**          |
 
 \</div>
 
@@ -298,9 +269,7 @@ I actively practice Data Structures and Algorithms to improve my algorithmic thi
 
 ## 🎓 Education
 
-\<table>
-\<tr>
-\<td width="75%">
+\<table> \<tr> \<td width="75%" valign="middle">
 
 **Sardar Vallabhbhai National Institute of Technology (SVNIT)**
 
@@ -310,10 +279,9 @@ Surat, Gujarat
 
 August 2025 – Present
 
-\</td>
-\<td width="25%" align="center">
+\</td> \<td width="25%" align="center" valign="middle">
 
-### 8.56
+\<h1>8.56\</h1>
 
 **CGPA / 10**
 
@@ -328,17 +296,17 @@ August 2025 – Present
 \<div align="center">
 
 \<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)">
-\<img src="[https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=veershah90210-alt\&theme=tokyonight\&hide_border=true)" width="75%"/>
+\<img src="[https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=veershah90210-alt\&theme=tokyonight\&hide_border=true)" width="75%" />
 \</a>
 
 \<br/>\<br/>
 
 \<a href="[https://github.com/veershah90210-alt?tab=repositories](https://github.com/veershah90210-alt?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
 \<a href="[https://github.com/veershah90210-alt?tab=overview](https://github.com/veershah90210-alt?tab=overview)">
-\<img src="[https://img.shields.io/badge/View%20Contribution%20History-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Contribution%20History-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/View_Contribution_History-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Contribution_History-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
 \</div>
@@ -351,12 +319,18 @@ I'm always open to connecting with fellow developers, collaborating on interesti
 
 \<div align="center">
 
-\<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/veer-shah-7aa2b9372/](https://www.linkedin.com/in/veer-shah-7aa2b9372/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.linkedin.com/in/veer-shah-7aa2b9372/](https://www.linkedin.com/in/veer-shah-7aa2b9372/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
 
 \<br/>\<br/>
 
 **Building. Learning. Improving.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=2563EB\&height=100\&section=footer)" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=2563EB\&height=100\&section=footer)" width="100%" />
 
 \</div>
