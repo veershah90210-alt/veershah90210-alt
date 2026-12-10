@@ -1,301 +1,362 @@
-<div align="center">
+&#x20;\<div align="center">
 
-VEER SHAH
+# VEER SHAH
 
-Full-Stack Developer · AI Engineering · Competitive Programming
+### Full-Stack Developer | AI Engineering | Competitive Programming
 
-Computer Science & Engineering @ SVNIT Surat
+**Computer Science & Engineering @ SVNIT Surat**
 
-Building intelligent applications, engineering practical solutions, and solving challenging problems.
+*Building intelligent applications, engineering practical solutions, and solving challenging problems.*
 
-<p>
-  <a href="https://github.com/veershah90210-alt">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/veer-shah-7aa2b9372/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+\<p>
+\<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
+\<a href="[https://www.linkedin.com/in/veer-shah-7aa2b9372/](https://www.linkedin.com/in/veer-shah-7aa2b9372/)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
+\<img src="[https://img.shields.io/badge/SVNIT-Surat-2563EB?style=for-the-badge](https://img.shields.io/badge/SVNIT-Surat-2563EB?style=for-the-badge)"/>
+\</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=2563EB" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=2563EB](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=2563EB)" width="100%"/>
 
-</div>
+\</div>
 
-About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering undergraduate at Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat, with a strong interest in software engineering, AI-powered applications, and algorithmic problem solving.
+I'm a Computer Science and Engineering undergraduate at **Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat**, passionate about software engineering, AI-powered applications, and algorithmic problem solving.
 
-I enjoy building end-to-end applications, understanding how systems work under the hood, and turning ideas into functional products. My experience includes developing full-stack platforms, implementing RAG pipelines, working with vector databases, and building simulation-driven applications.
+I enjoy building end-to-end applications, understanding how systems work under the hood, and turning ideas into functional products.
 
-🎓 Education: B.Tech CSE, SVNIT Surat | CGPA: 8.56/10
+\<table>
+\<tr>
+\<td width="50%">
 
-💻 Development: Full-stack applications, REST APIs and backend systems
+🎓 **Education**
 
-🤖 AI Engineering: RAG pipelines, hybrid retrieval and vector search
+B.Tech CSE, SVNIT Surat
 
-🧠 Problem Solving: 350+ LeetCode problems and competitive programming
+**CGPA: 8.56/10**
 
-🏆 Hackathons: Two consecutive hackathon podium finishes
+\</td>
+\<td width="50%">
 
-🚀 Currently interested in: Scalable software systems, AI engineering and backend development
+💻 **Development**
 
-Technical Expertise
+Full-stack applications
 
-Programming Languages
+REST APIs and backend systems
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
-</p>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
 
-Frontend Development
+🤖 **AI Engineering**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" />
-</p>
+RAG pipelines
 
-React 19
+Hybrid retrieval and vector search
 
-Vite
+\</td>
+\<td width="50%">
 
-Tailwind CSS
+🧠 **Problem Solving**
 
-TanStack Router & Query
+350+ LeetCode problems
 
-Backend Development
+Codeforces Pupil — 1363
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
-</p>
+\</td>
+\</tr>
+\</table>
 
-Node.js and Express.js
+---
 
-FastAPI and Flask
+## 🛠️ Technical Expertise
 
-REST API Development
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-JWT Authentication and bcrypt
+### Programming Languages
 
-SQLAlchemy and Pydantic
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript](https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript)"/>
+\</p>
 
-AI / ML & Data Retrieval
+### Frontend Development
 
-Retrieval-Augmented Generation (RAG)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,vite,html,css,tailwind](https://skillicons.dev/icons?i=react,vite,html,css,tailwind)"/>
+\</p>
 
-MongoDB Atlas Vector Search
+- React 19
+- Vite
+- Tailwind CSS
+- TanStack Router & Query
 
-Sentence Transformers
+\</td>
+\<td width="50%" valign="top">
 
-Hybrid Search and Reciprocal Rank Fusion (RRF)
+### Backend Development
 
-Gemini API
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,flask](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask)"/>
+\</p>
 
-Databases
+- Node.js and Express.js
+- FastAPI and Flask
+- REST API Development
+- JWT Authentication and bcrypt
+- SQLAlchemy and Pydantic
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite" />
-</p>
+### Databases
 
-MongoDB Atlas
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite)"/>
+\</p>
 
-MySQL
+- MongoDB Atlas
+- MySQL
+- PostgreSQL
+- SQLite
 
-PostgreSQL
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-SQLite
+### AI / ML & Data Retrieval
 
-Tools & Platforms
+- Retrieval-Augmented Generation (RAG)
+- MongoDB Atlas Vector Search
+- Sentence Transformers
+- Hybrid Search
+- Reciprocal Rank Fusion (RRF)
+- Gemini API
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,vercel" />
-</p>
+\</td>
+\<td width="50%" valign="top">
 
-Git & GitHub
+### Tools & Platforms
 
-Linux
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,vercel](https://skillicons.dev/icons?i=git,github,linux,vscode,vercel)"/>
+\</p>
 
-Render
+- Git & GitHub
+- Linux
+- Render
+- Vercel
 
-Vercel
+\</td>
+\</tr>
+\</table>
 
-Computer Science Fundamentals
+### Computer Science Fundamentals
 
-Data Structures & Algorithms
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `Computer Organization` · `Algorithm Design & Analysis`
 
-Object-Oriented Programming
+---
 
-Database Management Systems
+## 🚀 Featured Projects
 
-Computer Organization
+\<table>
+\<tr>
+\<td>
 
-Algorithm Design and Analysis
+### 01. DexMind
 
-Featured Projects
+**RAG-Powered Pokémon Intelligence Platform**
 
-01. DexMind
+\<p>
+\<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)"/>
+\<img src="[https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Gemini-AI-4285F4?logo=google](https://img.shields.io/badge/Gemini-AI-4285F4?logo=google)"/>
+\</p>
 
-RAG-Powered Pokémon Intelligence Platform
+\
 
-<sub>React · FastAPI · MongoDB Atlas · Gemini · Sentence Transformers</sub>
 
-GitHub Repository · Live Application
+Led a three-member team, **404NotFound**, to secure 2nd Place at Uncharted Hackathon 2026, organized by Nexus SVNIT in collaboration with MongoDB.
 
-Led a three-member team, 404NotFound, to secure 2nd Place at Uncharted Hackathon 2026, organized by Nexus SVNIT in collaboration with MongoDB.
+**Key Engineering Contributions**
 
-Key Engineering Contributions
+- Engineered a RAG pipeline combining MongoDB Atlas Vector Search and full-text search.
+- Generated 384-dimensional Sentence Transformer embeddings and implemented cosine similarity-based retrieval.
+- Integrated Reciprocal Rank Fusion (RRF) to combine semantic and keyword search results.
+- Implemented grounded AI responses with verifiable citations, hallucinated-reference validation and abstention on unanswerable queries.
+- Developed FastAPI endpoints for question answering, Pokémon comparisons, data ingestion and a deterministic team advisor.
+- Ingested 151 Pokémon from PokéAPI into MongoDB Atlas.
+- Built a React 19 + Vite frontend featuring an AI assistant, evidence inspector, Pokédex explorer and comparison interface.
 
-Engineered a Retrieval-Augmented Generation pipeline combining MongoDB Atlas Vector Search and full-text search.
+**Achievement: 🥈 2nd Place — Uncharted Hackathon 2026**
 
-Generated 384-dimensional Sentence Transformer embeddings and implemented cosine similarity-based retrieval.
+\</td>
+\</tr>
+\<tr>
+\<td>
 
-Integrated Reciprocal Rank Fusion (RRF) to combine semantic and keyword search results.
+### 02. Rump
 
-Implemented grounded AI responses with verifiable citations, hallucinated-reference validation and abstention on unanswerable queries.
+**Working Capital Resilience Platform**
 
-Developed FastAPI endpoints for question answering, Pokémon comparisons, data ingestion and a deterministic team advisor.
+\<p>
+\<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-009688?logo=fastapi)"/>
+\<img src="[https://img.shields.io/badge/SQLAlchemy-Backend-D71F00](https://img.shields.io/badge/SQLAlchemy-Backend-D71F00)"/>
+\</p>
 
-Ingested 151 Pokémon from PokéAPI into MongoDB Atlas.
+\
 
-Built a React 19 + Vite frontend featuring an AI assistant, evidence inspector, Pokédex explorer and comparison interface.
 
-Achievement: 🥈 2nd Place — Uncharted Hackathon 2026.
-
-02. Rump
-
-Working Capital Resilience Platform
-
-<sub>React · TypeScript · FastAPI · SQLAlchemy · Render</sub>
-
-GitHub Repository · Live Application
-
-Built as part of a three-member team for M# 2026, MIT Manipal's flagship hackathon, where the team secured 3rd Place (2nd Runner-Up).
+Built as part of a three-member team for **M# 2026**, MIT Manipal's flagship hackathon, where the team secured 3rd Place (2nd Runner-Up).
 
 A platform designed to help SMEs anticipate supply-chain disruptions and protect working capital through deterministic financial simulations.
 
-Key Engineering Contributions
+**Key Engineering Contributions**
 
-Developed a FastAPI and SQLAlchemy 2.0 backend with Pydantic validation.
+- Developed a FastAPI and SQLAlchemy 2.0 backend with Pydantic validation.
+- Engineered a deterministic contagion engine to simulate late payments, supplier price increases and demand drops.
+- Tracked downstream order failures, zero-cash runway dates and total contagion costs.
+- Built a type-safe React 19 + TypeScript frontend using TanStack Router, TanStack Query and Tailwind CSS.
+- Implemented an interactive supply-chain dependency graph to identify single points of failure and counterparty exposure.
+- Developed rescue simulations involving auto-phasing, split-escrow and invoice factoring.
+- Implemented financial calculations using integer-paise arithmetic and tested application logic with Vitest.
 
-Engineered a deterministic contagion engine to simulate late payments, supplier price increases and demand drops.
+**Achievement: 🥉 3rd Place — M# 2026, MIT Manipal**
 
-Tracked downstream order failures, zero-cash runway dates and total contagion costs.
+\</td>
+\</tr>
+\</table>
 
-Built a type-safe React 19 + TypeScript frontend using TanStack Router, TanStack Query and Tailwind CSS.
+---
 
-Implemented an interactive supply-chain dependency graph to identify single points of failure and counterparty exposure.
-
-Developed rescue simulations involving auto-phasing, split-escrow and invoice factoring.
-
-Implemented financial calculations using integer-paise arithmetic and tested application logic with Vitest.
-
-Achievement: 🥉 3rd Place — M# 2026, MIT Manipal.
-
-Competitive Programming
+## 🧠 Competitive Programming
 
 I actively practice Data Structures and Algorithms to improve my algorithmic thinking, coding efficiency and problem-solving abilities.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://leetcode.com/">
-  <img src="https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
+\<a href="[https://leetcode.com/](https://leetcode.com/)">
+\<img src="[https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-350%2B%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+\</a>
+\<a href="[https://codeforces.com/](https://codeforces.com/)">
+\<img src="[https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge\&logo=codeforces\&logoColor=white)"/>
+\</a>
 
-<a href="https://codeforces.com/">
-  <img src="https://img.shields.io/badge/Codeforces-1363%20Rating-445F9D?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
+\</div>
 
-</div>
+| Platform        | Achievement                      |
+| :-------------- | :------------------------------- |
+| LeetCode        | **350+** problems solved         |
+| Codeforces      | Maximum rating: **1363**         |
+| Codeforces Rank | **Pupil**                        |
+| GitHub          | **106 commits** in the last year |
 
-Platform
+---
 
-Milestone
+## 🏆 Achievements & Recognition
 
-LeetCode
+\<div align="center">
 
-350+ problems solved
+\<table>
+\<tr>
+\<th>Achievement\</th>
+\<th>Result\</th>
+\</tr>
+\<tr>
+\<td>Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB\</td>
+\<td>🥈 \<b>2nd Place\</b>\</td>
+\</tr>
+\<tr>
+\<td>M# 2026 — MIT Manipal\</td>
+\<td>🥉 \<b>3rd Place\</b>\</td>
+\</tr>
+\<tr>
+\<td>ACM Summer Challenge 2026\</td>
+\<td>\<b>1st Qualifiers, 4th Finals\</b>\</td>
+\</tr>
+\<tr>
+\<td>JEE Main\</td>
+\<td>\<b>99.52 Percentile\</b>\</td>
+\</tr>
+\<tr>
+\<td>JEE Advanced\</td>
+\<td>\<b>AIR 7877\</b>\</td>
+\</tr>
+\</table>
 
-Codeforces
+\</div>
 
-Maximum rating: 1363
+### Hackathon Highlights
 
-Codeforces Rank
+- Led a three-member team to 2nd Place at Uncharted Hackathon 2026.
+- Secured 3rd Place at M# 2026, MIT Manipal.
+- Achieved podium finishes in consecutive hackathons.
 
-Pupil
+---
 
-Achievements & Recognition
+## 🎓 Education
 
-Achievement
+\<table>
+\<tr>
+\<td width="75%">
 
-Result
-
-Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB
-
-🥈 2nd Place
-
-M# 2026 — MIT Manipal
-
-🥉 3rd Place
-
-ACM Summer Challenge 2026
-
-1st in Qualifiers, 4th in Finals
-
-JEE Main
-
-99.52 Percentile
-
-JEE Advanced
-
-AIR 7877
-
-Hackathon Highlights
-
-Led a three-member team to 2nd Place at Uncharted Hackathon 2026.
-
-Secured 3rd Place at M# 2026, MIT Manipal.
-
-Achieved podium finishes in consecutive hackathons.
-
-Education
-
-Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat
+**Sardar Vallabhbhai National Institute of Technology (SVNIT)**
 
 B.Tech. — Computer Science and Engineering
 
+Surat, Gujarat
+
 August 2025 – Present
 
-CGPA: 8.56 / 10
+\</td>
+\<td width="25%" align="center">
 
-GitHub Analytics
+### 8.56
 
-<div align="center">
+**CGPA / 10**
 
-<a href="https://github.com/veershah90210-alt">
-  <img src="https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true" width="65%" />
-</a>
+\</td>
+\</tr>
+\</table>
 
-<br/><br/>
+---
 
-<a href="https://github.com/veershah90210-alt">
-  <img src="https://img.shields.io/badge/View%20GitHub%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+## 📊 GitHub Analytics
 
-</div>
+\<div align="center">
 
-Let's Connect
+\<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)">
+\<img src="[https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=veershah90210-alt\&theme=tokyonight\&hide_border=true)" width="75%"/>
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/veershah90210-alt?tab=repositories](https://github.com/veershah90210-alt?tab=repositories)">
+\<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://github.com/veershah90210-alt?tab=overview](https://github.com/veershah90210-alt?tab=overview)">
+\<img src="[https://img.shields.io/badge/View%20Contribution%20History-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Contribution%20History-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</div>
+
+---
+
+## 🤝 Let's Connect
 
 I'm always open to connecting with fellow developers, collaborating on interesting projects, participating in hackathons and exploring opportunities to learn and build.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/veershah90210-alt">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/veer-shah-7aa2b9372/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<a href="[https://github.com/veershah90210-alt](https://github.com/veershah90210-alt)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/veer-shah-7aa2b9372/](https://www.linkedin.com/in/veer-shah-7aa2b9372/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-Building. Learning. Improving.
+**Building. Learning. Improving.**
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=2563EB\&height=100\&section=footer)" width="100%"/>
+
+\</div>
