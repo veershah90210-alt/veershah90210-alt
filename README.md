@@ -1,13 +1,12 @@
- 
 <div align="center">
 
-# VEER SHAH
+VEER SHAH
 
-### Full-Stack Developer · AI Engineering · Competitive Programming
+Full-Stack Developer · AI Engineering · Competitive Programming
 
 Computer Science & Engineering @ SVNIT Surat
 
-*Building intelligent applications, engineering practical solutions, and solving challenging problems.*
+Building intelligent applications, engineering practical solutions, and solving challenging problems.
 
 <p>
   <a href="https://github.com/veershah90210-alt">
@@ -22,143 +21,175 @@ Computer Science & Engineering @ SVNIT Surat
 
 </div>
 
-## About Me
+About Me
 
-I'm a Computer Science and Engineering undergraduate at **Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat**, with a strong interest in software engineering, AI-powered applications, and algorithmic problem solving.
+I'm a Computer Science and Engineering undergraduate at Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat, with a strong interest in software engineering, AI-powered applications, and algorithmic problem solving.
 
 I enjoy building end-to-end applications, understanding how systems work under the hood, and turning ideas into functional products. My experience includes developing full-stack platforms, implementing RAG pipelines, working with vector databases, and building simulation-driven applications.
 
-- 🎓 **Education:** B.Tech CSE, SVNIT Surat | CGPA: 8.56/10
-- 💻 **Development:** Full-stack applications, REST APIs and backend systems
-- 🤖 **AI Engineering:** RAG pipelines, hybrid retrieval and vector search
-- 🧠 **Problem Solving:** 350+ LeetCode problems and competitive programming
-- 🏆 **Hackathons:** Two consecutive hackathon podium finishes
-- 🚀 **Currently interested in:** Scalable software systems, AI engineering and backend development
+🎓 Education: B.Tech CSE, SVNIT Surat | CGPA: 8.56/10
 
----
+💻 Development: Full-stack applications, REST APIs and backend systems
 
-## Technical Expertise
+🤖 AI Engineering: RAG pipelines, hybrid retrieval and vector search
 
-### Programming Languages
+🧠 Problem Solving: 350+ LeetCode problems and competitive programming
+
+🏆 Hackathons: Two consecutive hackathon podium finishes
+
+🚀 Currently interested in: Scalable software systems, AI engineering and backend development
+
+Technical Expertise
+
+Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
 </p>
 
-### Frontend Development
+Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" />
 </p>
 
-- React 19
-- Vite
-- Tailwind CSS
-- TanStack Router & Query
+React 19
 
-### Backend Development
+Vite
+
+Tailwind CSS
+
+TanStack Router & Query
+
+Backend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
 </p>
 
-- Node.js and Express.js
-- FastAPI and Flask
-- REST API Development
-- JWT Authentication and bcrypt
-- SQLAlchemy and Pydantic
+Node.js and Express.js
 
-### AI / ML & Data Retrieval
+FastAPI and Flask
 
-- Retrieval-Augmented Generation (RAG)
-- MongoDB Atlas Vector Search
-- Sentence Transformers
-- Hybrid Search and Reciprocal Rank Fusion (RRF)
-- Gemini API
+REST API Development
 
-### Databases
+JWT Authentication and bcrypt
+
+SQLAlchemy and Pydantic
+
+AI / ML & Data Retrieval
+
+Retrieval-Augmented Generation (RAG)
+
+MongoDB Atlas Vector Search
+
+Sentence Transformers
+
+Hybrid Search and Reciprocal Rank Fusion (RRF)
+
+Gemini API
+
+Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite" />
 </p>
 
-- MongoDB Atlas
-- MySQL
-- PostgreSQL
-- SQLite
+MongoDB Atlas
 
-### Tools & Platforms
+MySQL
+
+PostgreSQL
+
+SQLite
+
+Tools & Platforms
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,vercel" />
 </p>
 
-- Git & GitHub
-- Linux
-- Render
-- Vercel
+Git & GitHub
 
-### Computer Science Fundamentals
+Linux
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Computer Organization
-- Algorithm Design and Analysis
+Render
 
----
+Vercel
 
-## Featured Projects
+Computer Science Fundamentals
 
-### 01. DexMind
-**RAG-Powered Pokémon Intelligence Platform**
+Data Structures & Algorithms
+
+Object-Oriented Programming
+
+Database Management Systems
+
+Computer Organization
+
+Algorithm Design and Analysis
+
+Featured Projects
+
+01. DexMind
+
+RAG-Powered Pokémon Intelligence Platform
 
 <sub>React · FastAPI · MongoDB Atlas · Gemini · Sentence Transformers</sub>
 
-[GitHub Repository](https://github.com/veershah90210-alt/DexMind) · [Live Application](https://dex-mind-pied.vercel.app/)
+GitHub Repository · Live Application
 
-Led a three-member team, **404NotFound**, to secure 2nd Place at Uncharted Hackathon 2026, organized by Nexus SVNIT in collaboration with MongoDB.
+Led a three-member team, 404NotFound, to secure 2nd Place at Uncharted Hackathon 2026, organized by Nexus SVNIT in collaboration with MongoDB.
 
-**Key Engineering Contributions**
+Key Engineering Contributions
 
-- Engineered a Retrieval-Augmented Generation pipeline combining MongoDB Atlas Vector Search and full-text search.
-- Generated 384-dimensional Sentence Transformer embeddings and implemented cosine similarity-based retrieval.
-- Integrated Reciprocal Rank Fusion (RRF) to combine semantic and keyword search results.
-- Implemented grounded AI responses with verifiable citations, hallucinated-reference validation and abstention on unanswerable queries.
-- Developed FastAPI endpoints for question answering, Pokémon comparisons, data ingestion and a deterministic team advisor.
-- Ingested 151 Pokémon from PokéAPI into MongoDB Atlas.
-- Built a React 19 + Vite frontend featuring an AI assistant, evidence inspector, Pokédex explorer and comparison interface.
+Engineered a Retrieval-Augmented Generation pipeline combining MongoDB Atlas Vector Search and full-text search.
 
-**Achievement:** 🥈 2nd Place — Uncharted Hackathon 2026.
+Generated 384-dimensional Sentence Transformer embeddings and implemented cosine similarity-based retrieval.
 
----
+Integrated Reciprocal Rank Fusion (RRF) to combine semantic and keyword search results.
 
-### 02. Rump
-**Working Capital Resilience Platform**
+Implemented grounded AI responses with verifiable citations, hallucinated-reference validation and abstention on unanswerable queries.
+
+Developed FastAPI endpoints for question answering, Pokémon comparisons, data ingestion and a deterministic team advisor.
+
+Ingested 151 Pokémon from PokéAPI into MongoDB Atlas.
+
+Built a React 19 + Vite frontend featuring an AI assistant, evidence inspector, Pokédex explorer and comparison interface.
+
+Achievement: 🥈 2nd Place — Uncharted Hackathon 2026.
+
+02. Rump
+
+Working Capital Resilience Platform
 
 <sub>React · TypeScript · FastAPI · SQLAlchemy · Render</sub>
 
-[GitHub Repository](https://github.com/veershah90210-alt/Rump) · [Live Application](https://rump-frontend.onrender.com/)
+GitHub Repository · Live Application
 
-Built as part of a three-member team for **M# 2026**, MIT Manipal's flagship hackathon, where the team secured 3rd Place (2nd Runner-Up).
+Built as part of a three-member team for M# 2026, MIT Manipal's flagship hackathon, where the team secured 3rd Place (2nd Runner-Up).
 
 A platform designed to help SMEs anticipate supply-chain disruptions and protect working capital through deterministic financial simulations.
 
-**Key Engineering Contributions**
+Key Engineering Contributions
 
-- Developed a FastAPI and SQLAlchemy 2.0 backend with Pydantic validation.
-- Engineered a deterministic contagion engine to simulate late payments, supplier price increases and demand drops.
-- Tracked downstream order failures, zero-cash runway dates and total contagion costs.
-- Built a type-safe React 19 + TypeScript frontend using TanStack Router, TanStack Query and Tailwind CSS.
-- Implemented an interactive supply-chain dependency graph to identify single points of failure and counterparty exposure.
-- Developed rescue simulations involving auto-phasing, split-escrow and invoice factoring.
-- Implemented financial calculations using integer-paise arithmetic and tested application logic with Vitest.
+Developed a FastAPI and SQLAlchemy 2.0 backend with Pydantic validation.
 
-**Achievement:** 🥉 3rd Place — M# 2026, MIT Manipal.
+Engineered a deterministic contagion engine to simulate late payments, supplier price increases and demand drops.
 
----
+Tracked downstream order failures, zero-cash runway dates and total contagion costs.
 
-## Competitive Programming
+Built a type-safe React 19 + TypeScript frontend using TanStack Router, TanStack Query and Tailwind CSS.
+
+Implemented an interactive supply-chain dependency graph to identify single points of failure and counterparty exposure.
+
+Developed rescue simulations involving auto-phasing, split-escrow and invoice factoring.
+
+Implemented financial calculations using integer-paise arithmetic and tested application logic with Vitest.
+
+Achievement: 🥉 3rd Place — M# 2026, MIT Manipal.
+
+Competitive Programming
 
 I actively practice Data Structures and Algorithms to improve my algorithmic thinking, coding efficiency and problem-solving abilities.
 
@@ -174,65 +205,83 @@ I actively practice Data Structures and Algorithms to improve my algorithmic thi
 
 </div>
 
-| Platform | Milestone |
-|---|---|
-| LeetCode | 350+ problems solved |
-| Codeforces | Maximum rating: 1363 |
-| Codeforces Rank | Pupil |
+Platform
 
----
+Milestone
 
-## Achievements & Recognition
+LeetCode
 
-| Achievement | Result |
-|---|---|
-| Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB | 🥈 2nd Place |
-| M# 2026 — MIT Manipal | 🥉 3rd Place |
-| ACM Summer Challenge 2026 | 1st in Qualifiers, 4th in Finals |
-| JEE Main | 99.52 Percentile |
-| JEE Advanced | AIR 7877 |
+350+ problems solved
 
-**Hackathon Highlights**
+Codeforces
 
-- Led a three-member team to 2nd Place at Uncharted Hackathon 2026.
-- Secured 3rd Place at M# 2026, MIT Manipal.
-- Achieved podium finishes in consecutive hackathons.
+Maximum rating: 1363
 
----
+Codeforces Rank
 
-## Education
+Pupil
 
-**Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat**
+Achievements & Recognition
+
+Achievement
+
+Result
+
+Uncharted Hackathon 2026 — Nexus SVNIT × MongoDB
+
+🥈 2nd Place
+
+M# 2026 — MIT Manipal
+
+🥉 3rd Place
+
+ACM Summer Challenge 2026
+
+1st in Qualifiers, 4th in Finals
+
+JEE Main
+
+99.52 Percentile
+
+JEE Advanced
+
+AIR 7877
+
+Hackathon Highlights
+
+Led a three-member team to 2nd Place at Uncharted Hackathon 2026.
+
+Secured 3rd Place at M# 2026, MIT Manipal.
+
+Achieved podium finishes in consecutive hackathons.
+
+Education
+
+Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat
 
 B.Tech. — Computer Science and Engineering
 
 August 2025 – Present
 
-**CGPA: 8.56 / 10**
+CGPA: 8.56 / 10
 
----
-
-## GitHub Analytics
+GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=veershah90210-alt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<a href="https://github.com/veershah90210-alt">
+  <img src="https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true" width="65%" />
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veershah90210-alt&layout=compact&theme=tokyonight&hide_border=true" />
+<br/><br/>
 
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=veershah90210-alt&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=veershah90210-alt&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<a href="https://github.com/veershah90210-alt">
+  <img src="https://img.shields.io/badge/View%20GitHub%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
----
-
-## Let's Connect
+Let's Connect
 
 I'm always open to connecting with fellow developers, collaborating on interesting projects, participating in hackathons and exploring opportunities to learn and build.
 
@@ -247,6 +296,6 @@ I'm always open to connecting with fellow developers, collaborating on interesti
 
 <br/><br/>
 
-**Building. Learning. Improving.**
+Building. Learning. Improving.
 
 </div>
